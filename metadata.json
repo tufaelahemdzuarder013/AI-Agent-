@@ -1,0 +1,6 @@
+{
+  "name": "HRM AI Agent",
+  "description": "An AI-powered Human Resource Management system featuring smart analytics, employee management, AI CV screening, and voice/text chatbot control.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
